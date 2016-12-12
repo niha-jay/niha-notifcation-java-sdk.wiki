@@ -10,3 +10,8 @@ Use-cases:
 * Scenario 1: I am a developer at startup and I want to implement push-notification capability without any headache and cost.
 * Scenario 2: I am an IoT device vendor admin and I would like to push notification to all my consumers!
 *  
+
+Reference guides:
+* http://lelylan.github.io/
+* http://docs.urbanairship.com/
+* http://docs.urbanairship.com/topic-guides/channels.html
